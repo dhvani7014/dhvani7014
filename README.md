@@ -53,7 +53,6 @@ status:      Open to Software Engineering & AI/ML roles starting 2027
 
 | Project | Description |
 |---|---|
-| **Scrollback** | Gives viewers a live, selectable, scroll-back-able copy of a presenter's screen share, so slides and code can be copied instead of screenshotted. [Live demo](https://scrollback1.vercel.app/) |
 | **MiniDyn** | Rigid body dynamics simulator in C++ with a [live demo](https://minidyn.vercel.app) |
 | **Go Crawler & Link Validator** | Concurrent web link checker built in Go. [Live demo](https://concurrent-link-checker.onrender.com/) |
 | **SentinelAI** | AI-powered fraud investigation system with a distributed agent pipeline over PostgreSQL/Neo4j |
